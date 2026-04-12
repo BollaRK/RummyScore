@@ -1,0 +1,267 @@
+:root {
+  color-scheme: dark;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, #2f1f73 0%, rgba(47, 31, 115, 0) 38%),
+    radial-gradient(circle at top right, #12395f 0%, rgba(18, 57, 95, 0) 32%),
+    #070a16;
+  color: #f3f6ff;
+}
+
+.page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.badge {
+  display: inline-flex;
+  border: 1px solid #4f5dff;
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.hero-subtitle {
+  max-width: 760px;
+  margin: 1rem auto 0;
+  color: #b8c0e6;
+  line-height: 1.6;
+}
+
+.composer {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 2fr 1fr;
+  align-items: start;
+}
+
+.composer-form,
+.status-panel {
+  background: rgba(8, 11, 24, 0.76);
+  border: 1px solid rgba(122, 136, 255, 0.25);
+  border-radius: 18px;
+  padding: 1.25rem;
+  backdrop-filter: blur(10px);
+}
+
+.composer-form {
+  display: grid;
+  gap: 1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.45rem;
+  font-weight: 600;
+  color: #d5dcff;
+}
+
+textarea,
+select,
+input[type="range"] {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #2d376a;
+  background: rgba(5, 8, 17, 0.9);
+  color: #f5f7ff;
+  padding: 0.7rem 0.8rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+textarea:focus,
+select:focus,
+input:focus {
+  outline: 2px solid #5967ff;
+  outline-offset: 1px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox-label input {
+  inline-size: 1rem;
+  block-size: 1rem;
+}
+
+.preset-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.preset-pill {
+  border: 1px solid #39468b;
+  border-radius: 999px;
+  background: #0f1532;
+  color: #dce3ff;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.preset-pill:hover {
+  border-color: #7a88ff;
+}
+
+.generate-button {
+  border: 0;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #5667ff, #9e57ff);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.generate-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+.generate-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status-panel h2 {
+  margin-top: 0;
+}
+
+.notice {
+  background: rgba(76, 113, 255, 0.2);
+  border: 1px solid rgba(112, 140, 255, 0.38);
+  border-radius: 10px;
+  padding: 0.7rem;
+}
+
+code {
+  background: rgba(20, 26, 50, 0.95);
+  border-radius: 6px;
+  padding: 0.1rem 0.35rem;
+}
+
+.tracks {
+  margin-top: 2rem;
+}
+
+.track-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.track-card,
+.empty-card {
+  background: rgba(9, 12, 28, 0.82);
+  border-radius: 16px;
+  border: 1px solid rgba(94, 108, 193, 0.35);
+  padding: 1rem;
+}
+
+.track-card.loading {
+  border-style: dashed;
+}
+
+.track-card.error {
+  border-color: rgba(255, 98, 130, 0.55);
+}
+
+.track-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.track-header h3 {
+  margin: 0;
+}
+
+.mode-chip {
+  border-radius: 999px;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid rgba(122, 136, 255, 0.45);
+  color: #bfc8ff;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.track-meta,
+.track-prompt {
+  color: #bec6ef;
+}
+
+details {
+  margin: 0.7rem 0;
+}
+
+pre {
+  white-space: pre-wrap;
+  font-family: inherit;
+  line-height: 1.5;
+  color: #dfe5ff;
+}
+
+audio {
+  width: 100%;
+  margin-top: 0.8rem;
+}
+
+.download-link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  color: #9ca9ff;
+}
+
+@media (max-width: 960px) {
+  .composer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

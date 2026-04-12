@@ -1,0 +1,42 @@
+{
+  "name": "suno-clone-studio",
+  "version": "1.0.0",
+  "description": "AI-assisted web application for generating songs from text prompts.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BollaRK/RummyScore.git"
+  },
+  "keywords": [
+    "music",
+    "ai",
+    "nextjs",
+    "audio-generation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BollaRK/RummyScore/issues"
+  },
+  "homepage": "https://github.com/BollaRK/RummyScore#readme",
+  "dependencies": {
+    "next": "^16.2.3",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.3",
+    "typescript": "^6.0.2"
+  }
+}
