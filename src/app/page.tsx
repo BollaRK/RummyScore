@@ -38,7 +38,7 @@ interface GenerateSongApiResponse {
   warning?: string | null;
 }
 
-export default function HomePage(): JSX.Element {
+export default function HomePage(): React.JSX.Element {
   const [prompt, setPrompt] = useState(PROMPT_PRESETS[0]);
   const [style, setStyle] = useState("Pop");
   const [duration, setDuration] = useState(16);
